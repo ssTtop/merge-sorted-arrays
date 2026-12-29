@@ -12,6 +12,17 @@ A TypeScript function that merges three sorted integer arrays into one array in 
 
 - Node.js 22.18 or later
 
+## Download
+
+[Download ZIP](https://github.com/ssTtop/merge-sorted-arrays/archive/refs/heads/main.zip), extract it, then open a terminal in the extracted folder.
+
+Or clone with git:
+
+```bash
+git clone https://github.com/ssTtop/merge-sorted-arrays.git
+cd merge-sorted-arrays
+```
+
 ## Install
 
 ```bash
